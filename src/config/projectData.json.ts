@@ -4,6 +4,7 @@ import AlconFoldable from '@images/projects/alcon-foldable.webp';
 import AlconPhones from '@images/projects/alcon-phones.webp';
 import AlconTablet from '@images/projects/alcon-tablet.webp';
 import Nieves from '@images/projects/nieves.webp';
+import NievesMap from '@images/projects/nieves-map.webp';
 import VGarbi from '@images/projects/vgarbi.webp';
 
 export interface GalleryFrame {
@@ -72,10 +73,14 @@ export const projectData: ProjectItem[] = [
         src: Nieves,
         alt: 'The winter road operations platform on a desktop, a tablet and a phone: the shift schedule, weather station readings and road status.',
       },
+      {
+        src: NievesMap,
+        alt: 'The map viewer on a desktop: Álava labelled with mountain pass status, weather station readings and silo stock, next to the layer list and a silo stock table.',
+      },
     ],
     title: 'Nieves',
     description: `A web platform for coordinating critical winter road operations at the Provincial Council of Álava.
-    Modernizes a 15-year-old legacy desktop system with real-time GPS vehicle tracking, IoT weather sensor integration,
+    Modernizes a 15-year-old legacy desktop system with an interactive map viewer, real-time GPS vehicle tracking, IoT weather sensor integration,
     a complex shift coordination calendar, automated weather alerts via WebSockets, document generation,
     multi-factor authentication with role-based access, and a responsive UI.
     `,
@@ -89,6 +94,7 @@ export const projectData: ProjectItem[] = [
       { language: 'PostGIS', color: '#65974A' },
       { language: 'Socket.io', color: '#25C2A0' },
       { language: 'OpenLayers', color: '#1F6B75' },
+      { language: 'GeoServer', color: '#0092C8' },
       { language: 'Docker', color: '#2496ED' },
       { language: 'JWT', color: '#FB015B' },
     ],
