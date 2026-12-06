@@ -1,0 +1,34 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import PostImage from '@/components/Media/PostImage.astro';
+import { getReadingTime } from '@/utils/readingTime';
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+}
+
+const { post } = Astro.props;
+---
+
+<!-- The whole card is the link, as on /blog/, framed like the project cards. A row from md: the
+     cover as a 240px thumbnail, small enough not to compete with the project screenshots, and the
+     text beside it, where two lines of description match its height. Below md the cover heads the
+     card, as on /blog/. No date, which would only age the home page between posts. The cover
+     repeats the title, so it has no alt text of its own. -->
+<a
+  href={`/blog/${post.id}/`}
+  class="group grid gap-4 rounded border-2 border-base-700 p-4 transition-colors duration-300 hover:border-primary-500 data-[pressed]:border-primary-500 data-[pressed]:duration-0 md:grid-cols-[15rem_1fr] md:gap-6"
+>
+  <PostImage src={post.data.image} alt="" variant="thumb" />
+  <div>
+    <h3
+      class="h3 underline-ltr text-pretty group-data-[pressed]:bg-[length:100%_2px] group-data-[pressed]:duration-0"
+    >
+      {post.data.title}
+    </h3>
+    <div class="mt-2 text-sm text-base-400">{getReadingTime(post.body)}</div>
+    <p class="description mt-3 line-clamp-3 text-base-300 md:line-clamp-2">
+      {post.data.description}
+    </p>
+  </div>
+</a>

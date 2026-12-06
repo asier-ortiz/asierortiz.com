@@ -7,6 +7,7 @@ image: "../../assets/blog/judgment-debt.webp"
 tags: ["essays", "ai"]
 author: "Asier Ortiz"
 draft: false
+featured: true
 ---
 
 I started programming in 2019. For the first few years, most of what I learned came from being stuck: late nights with twenty Stack Overflow tabs and the official documentation open, chasing a bug that usually turned out to be one line. Nobody would design a training program that way. It was slow and often miserable, and almost everything I would now call judgment came out of it.

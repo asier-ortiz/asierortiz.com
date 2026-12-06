@@ -1,10 +1,12 @@
 ---
 /**
- * Post cover, on the listing cards and at the top of a post.
+ * Post cover, on the listing cards, at the top of a post and as the thumbnail of a featured post on
+ * the home page.
  *
  * Responsive candidates are generated from the asset; `sizes` matches the rendered width of
- * each placement (a card up to 476px, a ~736px post header). The container carries a skeleton
- * background until the image is in, and a lazy cover that arrives later fades in over it.
+ * each placement (a card up to 476px, a ~736px post header, a 240px thumbnail beside its text that
+ * spans its card below md). The container carries a skeleton background until the image is in,
+ * and a lazy cover that arrives later fades in over it.
  */
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
@@ -12,7 +14,7 @@ import type { ImageMetadata } from 'astro';
 interface Props {
   src: ImageMetadata;
   alt: string;
-  variant?: 'card' | 'hero';
+  variant?: 'card' | 'hero' | 'thumb';
   /**
    * - `priority`: the largest element of the first screen. First in the queue, decoded before paint.
    * - `eager`: also on the first screen, without competing with it.
@@ -25,13 +27,24 @@ interface Props {
 const { src, alt, variant = 'card', load = 'lazy', class: className = '' } = Astro.props;
 const priority = load === 'priority';
 
-const sizes =
-  variant === 'hero'
-    ? '(min-width: 768px) 736px, calc(100vw - 32px)'
-    : '(min-width: 1024px) 476px, (min-width: 768px) calc(50vw - 36px), calc(100vw - 32px)';
+const sizes = {
+  card: '(min-width: 1024px) 476px, (min-width: 768px) calc(50vw - 36px), calc(100vw - 32px)',
+  hero: '(min-width: 768px) 736px, calc(100vw - 32px)',
+  // Below md: the page's 1rem sides, the card's 2px borders and its 1rem padding.
+  thumb: '(min-width: 768px) 240px, calc(100vw - 68px)',
+}[variant];
+// A thumbnail sits inside its card, so all four corners are rounded; the other placements keep the
+// rounded top they have always had.
+const rounding = variant === 'thumb' ? 'rounded' : 'rounded-t-2xl';
 ---
 
-<div class:list={['post-image relative aspect-[3/2] w-full overflow-hidden rounded-t-2xl skeleton', className]}>
+<div
+  class:list={[
+    'post-image relative aspect-[3/2] w-full overflow-hidden skeleton',
+    rounding,
+    className,
+  ]}
+>
   <Image
     src={src}
     alt={alt}

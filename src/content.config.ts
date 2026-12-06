@@ -50,6 +50,10 @@ const blogCollection = defineCollection({
 
     draft: z.boolean().optional(),
 
+    // Shown at the end of the home page, under "From my blog": picked by hand for what they show
+    // of the work, not because they are the newest, so the section never dates. Two fill its row.
+    featured: z.boolean().optional(),
+
     tags: z
       .array(z.enum(TAGS))
       .nonempty({ message: 'Tags must contain at least one tag.' })

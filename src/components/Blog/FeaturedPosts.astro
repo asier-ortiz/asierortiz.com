@@ -1,0 +1,47 @@
+---
+import FeaturedPostCard from '@components/Blog/FeaturedPostCard.astro';
+import Button from '@components/Button/Button.astro';
+import Writing from '@components/Icons/Writing.astro';
+import { getFeaturedPosts } from '@/utils/posts';
+
+// The home page's last section: the posts marked featured, not the latest. With none featured
+// there is no section.
+//
+// The id lets the nav's scroll-spy (Nav.astro) see it, and on purpose no nav link points here:
+// '/ blog' leads to another page, as its slash says. So when the section is reached, Background
+// lets go of its underline and no link takes it. -scroll-mt-28 lands /#blog at the top like
+// /#projects, see Projects.astro.
+const posts = await getFeaturedPosts();
+---
+
+{
+  posts.length > 0 && (
+    <section id="blog" class="w-full -scroll-mt-28">
+      <div class="container pt-24 md:pt-36 lg:pt-44">
+        <div class="mx-auto max-w-lg md:max-w-full">
+          <h2 class="h2 flex items-center" data-aos="fade-up">
+            <Writing class="mr-2 size-10 description" />
+            <span>
+              From my <span class="text-gradient">blog.</span>
+            </span>
+          </h2>
+          {/* One post per row, a list rather than a second grid of projects.
+              role="list": Safari drops the list semantics of a list without markers. */}
+          <ul role="list" class="mt-10 grid gap-6">
+            {posts.map((post) => (
+              <li data-aos="fade-up">
+                <FeaturedPostCard post={post} />
+              </li>
+            ))}
+          </ul>
+          {/* The flex row keeps the button as wide as its label. */}
+          <div class="mt-8 flex">
+            <Button href="/blog/" variant="ghost" arrow="right">
+              All posts
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

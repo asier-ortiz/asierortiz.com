@@ -40,3 +40,8 @@ export async function getPublishedPostsSorted() {
     (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
   );
 }
+
+/** The posts picked for the home page (`featured` in their frontmatter), newest first. */
+export async function getFeaturedPosts() {
+  return (await getPublishedPostsSorted()).filter((post) => post.data.featured);
+}
