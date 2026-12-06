@@ -1,3 +1,9 @@
+## [1.89.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.88.1...v1.89.0) (2026-12-06)
+
+### Features
+
+* **home:** end the home page with hand-picked posts from the blog ([36d16ae](https://github.com/asier-ortiz/asierortiz.com/commit/36d16ae95db61a5f5d2112ce988e436677204920))
+
 ## [1.88.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.88.0...v1.88.1) (2026-11-19)
 
 ### Bug Fixes
