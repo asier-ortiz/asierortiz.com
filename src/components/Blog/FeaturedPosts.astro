@@ -1,7 +1,7 @@
 ---
 import FeaturedPostCard from '@components/Blog/FeaturedPostCard.astro';
 import Button from '@components/Button/Button.astro';
-import Writing from '@components/Icons/Writing.astro';
+import News from '@components/Icons/News.astro';
 import { getFeaturedPosts } from '@/utils/posts';
 
 // The home page's last section: the posts marked featured, not the latest. With none featured
@@ -20,7 +20,7 @@ const posts = await getFeaturedPosts();
       <div class="container pt-24 md:pt-36 lg:pt-44">
         <div class="mx-auto max-w-lg md:max-w-full">
           <h2 class="h2 flex items-center" data-aos="fade-up">
-            <Writing class="mr-2 size-10 description" />
+            <News class="mr-2 size-10 description" />
             <span>
               From my <span class="text-gradient">blog.</span>
             </span>
