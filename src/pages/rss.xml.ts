@@ -2,6 +2,7 @@ import rss from '@astrojs/rss';
 import { getPublishedPosts } from '@/utils/posts';
 import siteData from '@/config/siteData.json';
 import { absoluteUrl } from '@/utils/absoluteUrl';
+import { shareableImage } from '@/utils/shareableImage';
 
 export async function GET(context) {
   const posts = await getPublishedPosts();
@@ -27,22 +28,26 @@ export async function GET(context) {
         <link>${context.site}</link>
       </image>
     `,
-    items: posts
-      .map((post) => ({
-        title: post.data.title,
-        description: post.data.description,
-        link: `/blog/${post.id}`,
-        pubDate: post.data.pubDate,
-        author: `${siteData.author.email} (${siteData.author.name})`,
-        customData: `
+    items: await Promise.all(
+      posts.map(async (post) => {
+        const cover = absoluteUrl((await shareableImage(post.data.image)).src, context.site);
+        return {
+          title: post.data.title,
+          description: post.data.description,
+          link: `/blog/${post.id}`,
+          pubDate: post.data.pubDate,
+          author: `${siteData.author.email} (${siteData.author.name})`,
+          customData: `
           ${post.data.tags?.map((tag: string) => `<category>${tag}</category>`).join('\n') || ''}
-          <media:content url="${absoluteUrl(post.data.image.src, context.site)}" medium="image" />
+          <media:content url="${cover}" medium="image" />
           <content:encoded><![CDATA[
-            <img src="${absoluteUrl(post.data.image.src, context.site)}" alt="${post.data.title}" />
+            <img src="${cover}" alt="${post.data.title}" />
             <p>${post.data.description}</p>
             <p><a href="${absoluteUrl(`/blog/${post.id}/`, context.site)}">→ Read the full post</a></p>
           ]]></content:encoded>
         `,
-      })),
+        };
+      })
+    ),
   });
 }

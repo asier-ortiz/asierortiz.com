@@ -3,6 +3,9 @@
  * Post cover, on the listing cards, at the top of a post and as the thumbnail of a featured post on
  * the home page.
  *
+ * The covers are lossless PNG on purpose: sharp shrinks a WebP source while decoding it, which
+ * served them 10–15% softer. Off the site (previews, feeds) they go out as `shareableImage`.
+ *
  * Responsive candidates are generated from the asset; `sizes` matches the rendered width of
  * each placement (a card up to 476px, a ~736px post header, a 240px thumbnail beside its text that
  * spans its card below md). The container carries a skeleton background until the image is in,

@@ -3,7 +3,7 @@ title: "Judgment Debt: Shipping Faster Than We Learn"
 seoTitle: "Judgment Debt: Shipping Faster Than We Learn"
 description: "AI assistants took over the tedious hours of programming, and those hours were also where judgment got built. Notes on a gap that only shows when something breaks, on noticing my own plateau, and on why technical debt can only be repaid in judgment."
 pubDate: "2026-09-22"
-image: "../../assets/blog/judgment-debt.webp"
+image: "../../assets/blog/judgment-debt.png"
 tags: ["essays", "ai"]
 author: "Asier Ortiz"
 draft: false
