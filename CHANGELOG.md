@@ -1,3 +1,11 @@
+## [1.89.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.89.0...v1.89.1) (2026-12-07)
+
+### Bug Fixes
+
+* **blog:** serve the post covers at full sharpness ([ae7e8c3](https://github.com/asier-ortiz/asierortiz.com/commit/ae7e8c33058c764f88e1764d9edcfd1eccdab442))
+* **hero:** serve the portrait at full sharpness ([6b492c0](https://github.com/asier-ortiz/asierortiz.com/commit/6b492c05343cacee8504ac3ce16f9ac30427abe6))
+* **projects:** serve the gallery slides at full sharpness ([6ae8037](https://github.com/asier-ortiz/asierortiz.com/commit/6ae8037680219baba79aa9baadfa749155083efe))
+
 ## [1.89.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.88.1...v1.89.0) (2026-12-06)
 
 ### Features
