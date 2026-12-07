@@ -1,6 +1,8 @@
 ---
 import { Image } from 'astro:assets';
-import heroImage from '@assets/images/asier-ortiz.webp';
+// Lossless PNG on purpose, like the project gallery: sharp shrinks a WebP source while decoding
+// it, which served the portrait about 20% softer. Visitors still get Astro's WebP.
+import heroImage from '@assets/images/asier-ortiz.png';
 import siteData from '@config/siteData.json';
 import Button from '@components/Button/Button.astro';
 ---
