@@ -1,11 +1,14 @@
 import type { ImageMetadata } from 'astro';
-import ArabaMarket from '@images/projects/araba-market.webp';
-import AlconFoldable from '@images/projects/alcon-foldable.webp';
-import AlconPhones from '@images/projects/alcon-phones.webp';
-import AlconTablet from '@images/projects/alcon-tablet.webp';
-import Nieves from '@images/projects/nieves.webp';
-import NievesMap from '@images/projects/nieves-map.webp';
-import VGarbi from '@images/projects/vgarbi.webp';
+// The gallery's sources are lossless PNG on purpose: sharp shrinks a WebP source while decoding it
+// (libwebp's own scaler, not Lanczos), which served these screenshots up to 15% softer. Visitors
+// still get the WebP that Astro generates; only the copy in the repo is PNG.
+import ArabaMarket from '@images/projects/araba-market.png';
+import AlconFoldable from '@images/projects/alcon-foldable.png';
+import AlconPhones from '@images/projects/alcon-phones.png';
+import AlconTablet from '@images/projects/alcon-tablet.png';
+import Nieves from '@images/projects/nieves.png';
+import NievesMap from '@images/projects/nieves-map.png';
+import VGarbi from '@images/projects/vgarbi.png';
 
 export interface GalleryFrame {
   /** Shown in a 4:3 box that the image covers: export at 4:3, or keep background on the long sides. */
