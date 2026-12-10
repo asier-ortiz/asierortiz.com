@@ -1,3 +1,9 @@
+## [1.90.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.89.1...v1.90.0) (2026-12-10)
+
+### Features
+
+* **blog:** publish "Every Name, No Content" ([f229526](https://github.com/asier-ortiz/asierortiz.com/commit/f22952672320d1dca91c45ff2d18207388df6b67))
+
 ## [1.89.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.89.0...v1.89.1) (2026-12-07)
 
 ### Bug Fixes
