@@ -6,6 +6,10 @@ import ArabaMarket from '@images/projects/araba-market.png';
 import AlconFoldable from '@images/projects/alcon-foldable.png';
 import AlconPhones from '@images/projects/alcon-phones.png';
 import AlconTablet from '@images/projects/alcon-tablet.png';
+import BideanData from '@images/projects/bidean-data.png';
+import BideanHome from '@images/projects/bidean-home.png';
+import BideanLandscape from '@images/projects/bidean-landscape.png';
+import BideanRoad from '@images/projects/bidean-road.png';
 import Nieves from '@images/projects/nieves.png';
 import NievesMap from '@images/projects/nieves-map.png';
 import VGarbi from '@images/projects/vgarbi.png';
@@ -35,6 +39,49 @@ export interface Language {
 }
 
 export const projectData: ProjectItem[] = [
+  {
+    images: [
+      {
+        src: BideanHome,
+        alt: 'Bidean on a laptop and a phone: the live map of the Basque Country in dark mode with incidents and roadworks, and the home page with the main roads and the roads the visitor follows.',
+      },
+      {
+        src: BideanRoad,
+        alt: "The A-8's page on three phones: its incidents along a strip of kilometer points, the road's course through Bilbao on a map with its history, and its traffic cameras.",
+      },
+      {
+        src: BideanLandscape,
+        alt: "Two devices held sideways: the N-1's page with its incidents by direction, and the mountain passes with the Basque weather agency's warnings in dark mode.",
+      },
+      {
+        src: BideanData,
+        alt: 'The data page on a desktop display: incidents day by day over the last year, a hexagon map of where they happen, and the roads with the most incidents.',
+      },
+    ],
+    title: 'Bidean',
+    description: `A mobile-first web app that shows how the roads of the Basque Country are right now, built on official open data.
+    Features a live map and a page per road, town and province, incidents placed by kilometer point and updated in real time,
+    traffic cameras, mountain passes and weather warnings, years of incident history, and optional push alerts for the roads you follow,
+    with no accounts, in Spanish, Basque and English.
+    `,
+    href: 'https://bidean.eus/',
+    languages: [
+      { language: 'Java', color: '#F89820' },
+      { language: 'Spring Boot', color: '#6DB33F' },
+      { language: 'Spring Modulith', color: '#6DB33F' },
+      { language: 'Spring Batch', color: '#6DB33F' },
+      { language: 'Angular', color: '#DD0031' },
+      { language: 'TypeScript', color: '#3178C6' },
+      { language: 'PostgreSQL', color: '#336791' },
+      { language: 'PostGIS', color: '#65974A' },
+      { language: 'MapLibre', color: '#396CB2' },
+      { language: 'ECharts', color: '#AA344D' },
+      { language: 'Docker', color: '#2496ED' },
+      { language: 'Grafana', color: '#F46800' },
+    ],
+    buttonText: 'Visit Website',
+    buttonIcon: 'tdesign:internet',
+  },
   {
     images: [
       {
