@@ -1,3 +1,9 @@
+## [1.91.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.0...v1.91.1) (2026-12-21)
+
+### Bug Fixes
+
+* **projects:** show one foldable in Bidean's landscape mockup ([49a505a](https://github.com/asier-ortiz/asierortiz.com/commit/49a505a5bde685caca85448290193520e8be0240))
+
 ## [1.91.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.90.0...v1.91.0) (2026-12-21)
 
 ### Features
