@@ -1,3 +1,9 @@
+## [1.91.2](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.1...v1.91.2) (2026-12-21)
+
+### Bug Fixes
+
+* **projects:** show Bidean's foldable mockup upright ([e162b3b](https://github.com/asier-ortiz/asierortiz.com/commit/e162b3b0f6e61f52558342dc92a7e0ce5eb13f44))
+
 ## [1.91.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.0...v1.91.1) (2026-12-21)
 
 ### Bug Fixes
