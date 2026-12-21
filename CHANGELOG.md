@@ -1,3 +1,9 @@
+## [1.91.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.90.0...v1.91.0) (2026-12-21)
+
+### Features
+
+* **projects:** add Bidean road traffic web app project card ([3a72982](https://github.com/asier-ortiz/asierortiz.com/commit/3a72982ff35f83a248a4ee495d2125d68f248ea7))
+
 ## [1.90.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.89.1...v1.90.0) (2026-12-10)
 
 ### Features
