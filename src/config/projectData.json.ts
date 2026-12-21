@@ -51,7 +51,7 @@ export const projectData: ProjectItem[] = [
       },
       {
         src: BideanLandscape,
-        alt: "Two devices held sideways: the N-1's page with its incidents by direction, and the mountain passes with the Basque weather agency's warnings in dark mode.",
+        alt: "The Near you page on an open foldable phone held sideways: the incidents within 10 km and how far away each one is, beside a map of Bilbao with a 10 km circle around the visitor's location.",
       },
       {
         src: BideanData,
