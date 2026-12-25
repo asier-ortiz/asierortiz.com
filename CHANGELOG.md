@@ -1,3 +1,9 @@
+## [1.91.3](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.2...v1.91.3) (2026-12-25)
+
+### Bug Fixes
+
+* **privacy:** name the newsletter subdomain ([2641a8a](https://github.com/asier-ortiz/asierortiz.com/commit/2641a8a23d6c65f0f6f536a9ed551f01ae93c597))
+
 ## [1.91.2](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.1...v1.91.2) (2026-12-21)
 
 ### Bug Fixes
