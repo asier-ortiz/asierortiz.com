@@ -2,7 +2,7 @@
   "name": "asierortiz",
   "private": true,
   "type": "module",
-  "version": "1.91.3",
+  "version": "1.92.0",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",

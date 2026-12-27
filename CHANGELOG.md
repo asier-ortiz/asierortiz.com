@@ -1,3 +1,9 @@
+## [1.92.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.3...v1.92.0) (2026-12-27)
+
+### Features
+
+* **projects:** link Bidean's repository from its card ([7890fb8](https://github.com/asier-ortiz/asierortiz.com/commit/7890fb80641a5af6dd2d1db96d8c02164b7745b9))
+
 ## [1.91.3](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.2...v1.91.3) (2026-12-25)
 
 ### Bug Fixes
