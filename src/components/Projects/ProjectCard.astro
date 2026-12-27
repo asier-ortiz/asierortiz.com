@@ -8,7 +8,7 @@ interface Props extends ProjectItem {
   rest?: any;
 }
 
-const { images, title, description, href, languages, buttonText, buttonIcon, ...rest } =
+const { images, title, description, href, repo, languages, buttonText, buttonIcon, ...rest } =
   Astro.props as Props;
 // A write-up on this site stays in the tab, so it cross-fades and Back returns to the card;
 // another site opens in a new tab, and its arrow points out of the page.
@@ -39,7 +39,13 @@ const galleryId = `${title.toLowerCase().replace(/\s+/g, '-')}-gallery`;
     <!-- Without a link, the slot holds a status label rather than a dimmed button: it is
          information, so it reads at full contrast (6:1), and the darker fill and missing arrow
          keep it from looking clickable. -->
-    <div class="mt-6 flex">
+    <!-- A project with a public repository has a second button. The two share a row where the card
+         has room for both (428px) and stack where it does not, on phones and on tablets in two
+         columns. The grid's tracks give them one width, so a stack has one right edge; a button
+         on its own keeps the width of its words. -->
+    <div
+      class="mt-6 grid grid-cols-[repeat(auto-fit,minmax(min(13rem,100%),max-content))] gap-3 [&>:only-child]:justify-self-start"
+    >
       {href ? (
         <Button
           variant="ghost"
@@ -58,6 +64,20 @@ const galleryId = `${title.toLowerCase().replace(/\s+/g, '-')}-gallery`;
           {buttonIcon && <Icon name={buttonIcon} class="h-5 w-5 mr-2" aria-hidden="true" />}
           {buttonText}
         </span>
+      )}
+      {repo && (
+        <Button
+          variant="ghost"
+          href={repo}
+          arrow="external"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover-button"
+        >
+          <Icon name="simple-icons:github" class="h-5 w-5 mr-2" aria-hidden="true" />
+          Source Code
+          <span class="sr-only">of {title} on GitHub</span>
+        </Button>
       )}
     </div>
   </div>

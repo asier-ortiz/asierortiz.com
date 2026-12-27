@@ -28,6 +28,8 @@ export interface ProjectItem {
   description: string;
   /** A same-site path such as /blog/<slug>/, or an absolute URL, which opens in a new tab. */
   href?: string;
+  /** The public repository, where there is one: a second button beside the main one. */
+  repo?: string;
   languages: Language[];
   buttonText: string;
   buttonIcon?: string;
@@ -65,6 +67,7 @@ export const projectData: ProjectItem[] = [
     with no accounts, in Spanish, Basque and English.
     `,
     href: 'https://bidean.eus/',
+    repo: 'https://github.com/asier-ortiz/bidean',
     languages: [
       { language: 'Java', color: '#F89820' },
       { language: 'Spring Boot', color: '#6DB33F' },
