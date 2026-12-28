@@ -190,7 +190,9 @@ export const projectData: ProjectItem[] = [
     built as a hybrid mobile app and a public website on a shared backend.
     Features an interactive map, a business directory organized by districts, and a promotional voucher system to boost local commerce.
     `,
-    href: 'https://www.arabamarket.eus/',
+    // The site stopped answering in October 2026, so the card links the Wayback Machine's last
+    // capture of it.
+    href: 'https://web.archive.org/web/20260816170112/https://www.arabamarket.eus/',
     languages: [
       { language: 'Ionic', color: '#3880FF' },
       { language: 'Vue', color: '#41B883' },
@@ -200,7 +202,7 @@ export const projectData: ProjectItem[] = [
       { language: 'MySQL', color: '#4479A1' },
       { language: 'Leaflet', color: '#76B041' },
     ],
-    buttonText: 'Visit Website',
+    buttonText: 'View Archived Site',
     buttonIcon: 'tdesign:internet',
   },
 ];
