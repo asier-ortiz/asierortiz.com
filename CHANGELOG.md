@@ -1,3 +1,9 @@
+## [1.92.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.92.0...v1.92.1) (2026-12-28)
+
+### Bug Fixes
+
+* **projects:** link Araba Market to its archived site ([270e4f1](https://github.com/asier-ortiz/asierortiz.com/commit/270e4f14d60bb7c10a7029bb2b080af691757d7e))
+
 ## [1.92.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.91.3...v1.92.0) (2026-12-27)
 
 ### Features
