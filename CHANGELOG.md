@@ -1,3 +1,9 @@
+## [1.93.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.92.1...v1.93.0) (2026-12-29)
+
+### Features
+
+* **uses:** add Stream Deck + XL and Apple Watch Ultra 4 ([4c26203](https://github.com/asier-ortiz/asierortiz.com/commit/4c26203fd34e7be4159452bb77fef971bf122265))
+
 ## [1.92.1](https://github.com/asier-ortiz/asierortiz.com/compare/v1.92.0...v1.92.1) (2026-12-28)
 
 ### Bug Fixes
