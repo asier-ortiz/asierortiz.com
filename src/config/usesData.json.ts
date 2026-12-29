@@ -97,6 +97,7 @@ export const setup: UsesGroup<Device>[] = [
       { name: 'Keychron K5 Pro RGB', details: ['Gateron Red switches'] },
       { name: 'Logitech G502 X' },
       { name: 'Logitech MX Master 3' },
+      { name: 'Elgato Stream Deck + XL', details: ['development shortcuts'] },
     ],
   },
   {
@@ -110,8 +111,12 @@ export const setup: UsesGroup<Device>[] = [
     ],
   },
   {
-    title: 'Phones',
-    items: [{ name: 'iPhone 18 Pro' }, { name: 'iPhone 13 Pro', details: ['Continuity Camera'] }],
+    title: 'Phones & watch',
+    items: [
+      { name: 'iPhone 18 Pro' },
+      { name: 'iPhone 13 Pro', details: ['Continuity Camera'] },
+      { name: 'Apple Watch Ultra 4' },
+    ],
   },
   {
     title: 'Storage & network',
