@@ -39,6 +39,7 @@ import { getPositionIn, getPositionOut } from './helpers/offsetCalculator';
  */
 let aosElements = [] as AOSElement[];
 let initialized = false;
+let scrolled = false;
 
 /**
  * Default options, can be overwritten in the init method
@@ -61,11 +62,24 @@ let options: AOSDefaultOptions = {
   debounceDelay: 50,
 };
 
+/**
+ * Show or hide elements for where the page is now.
+ * The offset holds an element back until it is that far into the screen, so that its entrance is
+ * seen as the scroll brings it in. Before the first scroll nothing is being brought in, and the
+ * wait only left blank what was already on screen: a first row of cards that began 95px above the
+ * bottom of the window stayed hidden under its heading until the visitor moved. So while the page
+ * has not scrolled, whatever is on screen enters. (With `once` off, the first scroll would hide
+ * such an element again until it was past the offset; the site sets `once`.)
+ */
+const check = function check() {
+  handleScroll(aosElements, scrolled ? 0 : options.offset);
+};
+
 const initializeScroll = function initializeScroll() {
   // Extend elements objects in aosElements with their positions and animation
   aosElements = prepare(aosElements, options);
   // Perform scroll event, to refresh view and show/hide elements
-  handleScroll(aosElements);
+  check();
 
   /**
    * Handle scroll event to animate elements on scroll
@@ -73,7 +87,7 @@ const initializeScroll = function initializeScroll() {
   window.addEventListener(
     'scroll',
     throttle(() => {
-      // handleScroll(aosElements, options.once);
+      scrolled = true;
       handleScroll(aosElements);
     }, options.throttleDelay)
   );
@@ -102,7 +116,7 @@ const recalculatePositions = function recalculate() {
       };
     });
     // Perform scroll event, to refresh view and show/hide elements
-    handleScroll(aosElements);
+    check();
   }
 };
 

@@ -93,10 +93,11 @@ const applyClasses = (el: any, top: number) => {
  * Scroll logic - add or remove 'aos-animate' class on scroll
  *
  * @param  {array} $elements         array of elements nodes
+ * @param  {int}   lead              pixels to count as scrolled beyond the real position
  * @return {void}
  */
-const handleScroll = ($elements) =>
+const handleScroll = ($elements, lead = 0) =>
   // $elements.forEach((el, i) => applyClasses(el, window.pageYOffset)); // deprecated
-  $elements.forEach((el, i) => applyClasses(el, window.scrollY));
+  $elements.forEach((el, i) => applyClasses(el, window.scrollY + lead));
 
 export default handleScroll;
