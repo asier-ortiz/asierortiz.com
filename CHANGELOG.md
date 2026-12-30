@@ -1,3 +1,13 @@
+## [1.94.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.93.0...v1.94.0) (2026-12-30)
+
+### Features
+
+* **projects:** the heading enters as the page opens ([58c0a3d](https://github.com/asier-ortiz/asierortiz.com/commit/58c0a3d75134f7f1b30f6a7c1246021092b50b94))
+
+### Bug Fixes
+
+* **home:** entrances play at load for what is already on screen ([d82e7f4](https://github.com/asier-ortiz/asierortiz.com/commit/d82e7f454dcc910ed4a29f77e44b814bf963a89b))
+
 ## [1.93.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.92.1...v1.93.0) (2026-12-29)
 
 ### Features
