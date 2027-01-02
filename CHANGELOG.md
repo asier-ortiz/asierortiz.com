@@ -1,3 +1,9 @@
+## [1.95.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.94.0...v1.95.0) (2027-01-02)
+
+### Features
+
+* **hero:** remove the Get in touch button ([9f4339a](https://github.com/asier-ortiz/asierortiz.com/commit/9f4339aac12bd3918d4ad34d490b9746afbff19e))
+
 ## [1.94.0](https://github.com/asier-ortiz/asierortiz.com/compare/v1.93.0...v1.94.0) (2026-12-30)
 
 ### Features
